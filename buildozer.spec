@@ -16,6 +16,7 @@ android.permissions = INTERNET,FOREGROUND_SERVICE,POST_NOTIFICATIONS,WAKE_LOCK
 android.api = 33
 android.minapi = 24
 android.ndk = 25b
+android.build_tools_version = 35.0.0
 android.archs = arm64-v8a
 android.accept_sdk_license = True
 android.allow_backup = True
