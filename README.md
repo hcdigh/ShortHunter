@@ -1,1 +1,1 @@
-# ShortHunter1
+# ShortHunter
